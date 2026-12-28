@@ -1,14 +1,14 @@
 import streamlit as st
 import pandas as pd
 
-st.set_page_config(page_title="Athletic Meet 2024-25")
+st.set_page_config(page_title="Athletic Meet 2026-27")
 
 # Load data from csv into DataFrame
-merged_df = pd.read_csv("wadi_combined_2425.csv")
+merged_df = pd.read_csv("tgsw_data_26-27.csv")
 
 # Streamlit app
 st.title("The Galaxy School - Wadi")
-st.title("Athletic Meet 2024-25")
+st.title("Athletic Meet 2026-27")
 st.header("Student Performance App")
 
 # Dropdown to select student
